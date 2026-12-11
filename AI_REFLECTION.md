@@ -10,3 +10,9 @@ The included test runs checked the nine-number example, an even-sized array, a o
 
 I can now trace how the two indexes move inward and explain why the original array changes. I still need to practice writing loops and checking array indexes without relying on an example.
 
+My final random run was
+Array before reversing:
+37 35 52 24 65 52 17 62 71
+
+Array after reversing:
+71 62 17 52 65 24 52 35 37
